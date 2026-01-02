@@ -1,0 +1,20 @@
+{
+    "app_name": "Aurrex Trade",
+    "package_name": "com.aurrextrade.app",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/aurrextrade.com\/",
+    "orientation": "both",
+    "fullscreen": true,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": true,
+    "back_button": false,
+    "file_downloads": false,
+    "description": "Aurrex Trade is a cutting-edge mobile application that provides seamless access to the Aurrex Trade platform, available at https:\/\/aurrextrade.com\/, offering a comprehensive trading experience. Download the app to discover a world of trading opportunities and stay connected to the markets on-the-go.",
+    "build_id": "69578c7e15cae_1767345278",
+    "app_icon_path": "\/var\/www\/html\/uploads\/app_icon_69578c7e15cae_1767345278.png",
+    "splash_icon_path": "\/var\/www\/html\/uploads\/splash_icon_69578c7e15cae_1767345278.png",
+    "created_at": "2026-01-02 09:14:38"
+}
